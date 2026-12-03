@@ -1,0 +1,38 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "REACH v3 live site getreach-v3.pages.dev captured 3 Dec 2026; fictional example report",
+ "files": {
+  "reach-feature-1-20261203.png": {
+   "bytes": 278318,
+   "sha256": "765d5dc5dda904bed1b317c81fbb03ee02a202a76dbf1facfbc0962af77aace5"
+  },
+  "reach-feature-2-20261203.png": {
+   "bytes": 325883,
+   "sha256": "5db5505cfc522b6c13dbca5acb04ce2f892bd1adfa912cef4de0c0e9b539f971"
+  },
+  "reach-feature-3-20261203.png": {
+   "bytes": 256124,
+   "sha256": "a565f4053e3a2020796e4f69a6bf264f747e2d31bc86d3cfcd75fc821a208983"
+  },
+  "reach-film-20261203-9x16.mp4": {
+   "bytes": 15570203,
+   "sha256": "f0199a1e1c224f03004064255ae46e179658cf85f38f4d4f7ee2a37927a5a591"
+  },
+  "reach-film-20261203.mp4": {
+   "bytes": 15820123,
+   "sha256": "01131eca4269bf4f4834729a315fd9043445d8e9dfe9fb63f7b9d56858ecbd7d"
+  },
+  "reach-hero-20261203.png": {
+   "bytes": 130589,
+   "sha256": "a721fedcb97272be3db414d71301eb8c16cc9abff3b13251d92848000d8e0efe"
+  },
+  "reach-poster-20261203.png": {
+   "bytes": 210697,
+   "sha256": "9fb5f3c189950c82851371449325afe9cd9dbd54a108dfa12cf1bf07c22f8d4a"
+  },
+  "reach-teaser-20261203.gif": {
+   "bytes": 1767284,
+   "sha256": "55b8b7b0d9d0a20853ff5bff421b1d3299548b9bd0862a70f0e6d7d34526a1d5"
+  }
+ }
+}
