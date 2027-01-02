@@ -2,9 +2,9 @@
 
 ![“What does AI tell patients?” A question mark made of gold particles glows inside a speech bubble on the right.](assets/cover-2027-01.jpg)
 
-Can I book in English? I built REACH so a clinic can see how AI answers questions like this, check the answers against its own information and review a correction. After the clinic updates its site, REACH asks the same questions again.
+“Can I book in English?” A clinic might show up in the answer even if the booking instructions are wrong. I built REACH to check those two things separately.
 
-A clinic can show up in an answer and still have the wrong opening hours listed. I kept those two checks separate so the team can see exactly what needs correcting.
+The clinic can compare what AI tells patients with its own information and review a correction. Once the team updates the website, REACH asks the same question again so they can see what changed.
 
 [Visit REACH](https://getreach-v3.pages.dev/en/)
 
